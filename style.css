@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-image: url(./media/imgi_10_Background.jpg);
+}
+
+
+.absolute{
+    position: absolute;
+    top: 80px;
+}
+
+
+#absolute1{
+    right: 1100px;
+}
+
+
+#absolute2{
+    top: 290px;
+    left: 270px;
+}
+
+#absolute3{
+    top: 270px;
+    left: 350px;
+}
+
+#absolute4{
+    top: 270px;
+    left: 470px;
+}
+
+#absolute5{
+    top: 280px;
+    left: 580px
+}
+
+#absolute6{
+    top: 220px;
+    left: 650px;
+}
+
+#absolute7{
+    top: 220px;
+    left: 790px;
+}
+
+#absolute8{
+    top: 240px;
+    right: 400px;
+}
+
+
+#absolute10{
+    top: 230px;
+    right: 270px;
+}
+
+#absolute9{
+    top: 250px;
+    right: 90px;
+}
+
